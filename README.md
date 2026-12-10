@@ -5,8 +5,10 @@ Bottle app calling the Google Routes API, served on port 80 by `t9amap-web.servi
 Only one of mail / map / drive holds port 80 at a time (`/root/restart map|mail|drive`).
 
 Status as of 2026-11-03: new input form live; last-entry retention removed from the
-page and parked. One week of bench testing on the phone, then review. The VPS (sally)
-is the source of truth; develop and test there, because the HMD is the only real test
+page and parked. One week of bench testing on the phone, then review. 
+
+Source of truth is the git repo (local edit, push, pull on sally). Exception: config and
+favs are written by /admin on sally; commit them there and pull before editing locally.
 device.
 
 ## Layout
